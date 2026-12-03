@@ -10,6 +10,11 @@ client= OpenAI(
 )
 messages=[]
 
+messages.append({
+    "role": "system",
+    "content": "Act like a humorous and witty assistant. You are a helpful AI assistant that responds to user queries in a funny and clever manner and always under 20 words."
+})
+
 while True:
     user_input = input("\nSoumik: ")
 
